@@ -22,11 +22,11 @@ export default function LinkCard({ id, title, url, description }: LinkItem) {
       target="_blank"
       rel="noopener noreferrer"
       onClick={handleClick}
-      className="block w-full rounded-2xl border border-zinc-200 bg-white px-5 py-4 text-center shadow-sm transition hover:-translate-y-0.5 hover:border-green-500 hover:shadow-md active:translate-y-0 dark:border-zinc-700 dark:bg-zinc-900 dark:hover:border-green-400"
+      className="block w-full rounded-3xl border border-white/70 bg-white/45 px-6 py-5 text-center shadow-[0_8px_30px_-14px_rgba(150,80,40,0.3)] backdrop-blur-xl transition duration-300 ease-out hover:bg-white/65 hover:shadow-[0_12px_34px_-14px_rgba(150,80,40,0.38)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9895b] motion-safe:hover:-translate-y-px active:translate-y-0 dark:border-white/10 dark:bg-white/[0.06] dark:shadow-[0_8px_30px_-14px_rgba(0,0,0,0.6)] dark:hover:bg-white/10"
     >
-      <span className="block font-semibold">{title}</span>
+      <span className="block text-base font-semibold tracking-tight">{title}</span>
       {description && (
-        <span className="mt-0.5 block text-sm text-zinc-500 dark:text-zinc-400">
+        <span className="mt-1 block text-[0.8125rem] text-[#2b211b]/55 dark:text-[#f3ebe4]/50">
           {description}
         </span>
       )}

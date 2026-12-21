@@ -13,11 +13,12 @@ export type Profile = {
 };
 
 // 여기만 수정하면 페이지 내용이 바뀝니다.
-// TODO: 아래는 보여주기용 더미값입니다. 실제 이름·소개·사진·링크로 교체하세요.
+// TODO: 링크(links)는 아직 보여주기용 더미값입니다. 실제 링크로 교체하세요.
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile.svg", // 더미 사진: public/ 폴더에 실제 사진을 넣고 경로를 바꾸세요
+  name: "심병섭",
+  bio: "풀스택개발자 : 요즘에는 AI개발에 관심이 많아요",
+  // 화면 표시 크기 144px의 2배(288px)로 받아 고해상도 화면에서도 선명하게 보이게 함
+  image: "https://placehold.co/288x288/orange/white/png",
   links: [
     {
       id: "github",
